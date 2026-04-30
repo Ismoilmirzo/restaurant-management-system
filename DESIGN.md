@@ -1,6 +1,6 @@
 # Design Overview
 
-The application follows the class structure from `Restaurant.pdf` and implements it as a Java console project.
+The application follows the class structure from `Restaurant.pdf` and implements it as a Java GUI project.
 
 ## Main Actors
 
@@ -37,4 +37,4 @@ The application follows the class structure from `Restaurant.pdf` and implements
 - `processPayment`
 - `createUpcomingReservationNotifications`
 
-`App` provides a console menu for manual demonstration. `SmokeTest` provides repeatable automated verification without external libraries.
+`GuiApp` provides a tabbed desktop interface for branch/menu review, reservations, orders, billing, notifications, reports, and employees. `App` remains as a console fallback for quick terminal demonstrations. `SmokeTest` provides repeatable automated verification without external libraries.
